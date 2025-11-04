@@ -1,0 +1,4 @@
+.eliza
+dist
+node_modules
+.env
